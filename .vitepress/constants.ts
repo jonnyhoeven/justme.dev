@@ -28,6 +28,7 @@ export const SITE_CONSTANTS = {
     YOUTUBE: 'https://www.youtube.com/@JustDevMe',
     LINKEDIN: 'https://www.linkedin.com/in/jonnyhoeven/',
     GOOGLE_DEV: 'https://g.dev/jonnyvanderhoeven',
+    THINGIVERSE: 'https://www.thingiverse.com/jonnyhoeven',
     REPO: 'https://github.com/jonnyhoeven/justme.dev'
   },
   /** Viewport width (px) below which the hero shows the static avatar. CSS media queries can't read this; keep them at `MOBILE_BREAKPOINT - 1` / `MOBILE_BREAKPOINT` (768px). */
