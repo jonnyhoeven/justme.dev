@@ -17,4 +17,9 @@ overrides:
   # reason unknown (added in 9a9cdd4); likely the same advisory fix for the 5.x line (used by minimatch 11 via ESLint).
   'brace-expansion@5': '^5.0.12'
   # GHSA-g3hv-75wg-m249 (moderate, via ESLint), added in ba6cedc; see TODO.md. Remove once ESLint's minimatch resolves to a patched version unaided.
-  minimatch: '>=11.0.1'
+  # Bumped to >=11.0.10 for GHSA-hqmv-qgp3-jx75 (moderate) and GHSA-3924-r96c-gp9w (low).
+  minimatch: '>=11.0.10'
+  # GHSA-3q52-q7x4-mv8x (critical) / GHSA-hwj2-9rgp-wg3h (high), via eslint's cross-spawn.
+  cross-spawn: '>=7.1.1'
+  # GHSA-rfgr-cjwv-66j6 (moderate), via @typescript-eslint and eslint-plugin-vue.
+  semver: '>=7.8.6'
